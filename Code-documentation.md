@@ -1,0 +1,1 @@
+The javadoc documentation for the code files is aviable for donwload from here.
